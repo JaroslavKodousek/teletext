@@ -16,7 +16,7 @@ class DownloadTeletext:
 
     def __init__(self, page_ranges=None):
         if page_ranges is None:
-            page_ranges = [(100, 170), (600, 620)]  # Default ranges
+            page_ranges = [(100, 170)]  # Default ranges
         self.page_ranges = page_ranges
         self.saved_images = []
         self.pdf_path = None
