@@ -15,9 +15,7 @@ class DownloadTeletext:
     API_URL_TEMPLATE = "https://api-teletext.ceskatelevize.cz/pages/{page}/image.webp"
 
     def __init__(self, page_ranges=None):
-        if page_ranges is None:
-            page_ranges = [(100, 170)]  # Default ranges
-        self.page_ranges = page_ranges
+        self.page_ranges = page_ranges if page_ranges is not None else [(100, 170)]
         self.saved_images = []
         self.pdf_path = None
 
